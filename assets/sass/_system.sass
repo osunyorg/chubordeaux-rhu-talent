@@ -75,7 +75,8 @@ header#document-header
                 display: flex
                 flex-direction: column
                 padding-bottom: $spacing-3
-                li:nth-last-child(3), li:nth-last-child(2)
+                > li.menu-class-btn,
+                > li.menu-class-btn-light
                     border: 0 !important
                     margin-bottom: $spacing-2
                     order: 2
@@ -102,11 +103,6 @@ footer#document-footer
         color: var(--color-text-alt)
         a
             color: var(--color-text)
-    li, .footer-i18n > span[role="button"]
-        font-weight: 600
-        padding-bottom: $spacing-2
-        margin-bottom: -$spacing-2
-        line-height: 1 !important
     .footer-site
         display: none
         address
@@ -116,6 +112,9 @@ footer#document-footer
                 margin-top: $spacing-1
         p
             margin-top: $spacing-1
+    li, .footer-i18n > span[role="button"]
+        font-weight: 600
+        line-height: 1 !important
     @include media-breakpoint-up(desktop)
         .footer-legals
             ul
@@ -125,6 +124,10 @@ footer#document-footer
                     margin-top: 0 !important
         .footer-site
             max-width: columns(6)
+
+        li, .footer-i18n > span[role="button"]
+            padding-bottom: $spacing-2
+            margin-bottom: -$spacing-2
 
 .hero
     border-bottom: 2px solid var(--color-accent)
