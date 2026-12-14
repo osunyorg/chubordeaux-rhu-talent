@@ -44,12 +44,12 @@ header#document-header
         > li
             a, span
                 font-weight: 600
-            &:nth-last-child(3)
+            &.menu-class-btn-light
                 a
                     @extend .button
                     @extend .button--alt
                     color: var(--btn-color) !important
-            &:nth-last-child(2)
+            &.menu-class-btn
                 a
                     @extend .button
                     @extend .button--bordered
@@ -61,12 +61,14 @@ header#document-header
                 .nav-search
                     margin-left: auto
                     margin-right: $spacing-3
-                > li:nth-last-child(3)
-                    margin-left: $spacing-3
+                > li.menu-class-btn,
+                > li.menu-class-btn-light
                     order: 2
-                > li:nth-last-child(2)
+                > li.menu-class-btn-light
                     margin-left: $spacing-3
-                    order: 2
+                > li.i18n-dropdown
+                    margin-left: $spacing-2
+                    order: 3
     @include media-breakpoint-down(desktop)
         .menu
             .nav-level-1
@@ -100,8 +102,11 @@ footer#document-footer
         color: var(--color-text-alt)
         a
             color: var(--color-text)
-    li
+    li, .footer-i18n > span[role="button"]
         font-weight: 600
+        padding-bottom: $spacing-2
+        margin-bottom: -$spacing-2
+        line-height: 1 !important
     .footer-site
         display: none
         address
