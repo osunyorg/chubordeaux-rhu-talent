@@ -3,13 +3,13 @@ title: Menu principal
 items:
 - title: Projet
   slug: projet
-  target: "/projet/"
+  target: "/fr/projet/"
   kind: page
   new_tab: false
   children:
   - title: Contexte
     slug: contexte
-    target: "/projet/contexte-du-projet/"
+    target: "/fr/projet/contexte-du-projet/"
     kind: page
     new_tab: false
     children: []
@@ -18,7 +18,7 @@ items:
     file: content/fr/pages/projet/contexte-du-projet/_index.html
   - title: Work packages
     slug: work-packages
-    target: "/projet/work-packages/"
+    target: "/fr/projet/work-packages/"
     kind: page
     new_tab: false
     children: []
@@ -27,7 +27,7 @@ items:
     file: content/fr/pages/projet/work-packages/_index.html
   - title: Études
     slug: etudes
-    target: "/projet/etudes-de-validation/"
+    target: "/fr/projet/etudes-de-validation/"
     kind: page
     new_tab: false
     children: []
@@ -35,20 +35,20 @@ items:
     path: "/pages/projet/etudes-de-validation"
     file: content/fr/pages/projet/etudes-de-validation/_index.html
   descendants_targets:
-  - "/projet/contexte-du-projet/"
-  - "/projet/etudes-de-validation/"
-  - "/projet/work-packages/"
+  - "/fr/projet/contexte-du-projet/"
+  - "/fr/projet/etudes-de-validation/"
+  - "/fr/projet/work-packages/"
   path: "/pages/projet"
   file: content/fr/pages/projet/_index.html
 - title: Résultats
   slug: resultats
-  target: "/resultats/"
+  target: "/fr/resultats/"
   kind: page
   new_tab: false
   children:
   - title: Actualités
     slug: actualites
-    target: "/resultats/actualites/"
+    target: "/fr/resultats/actualites/"
     kind: page
     new_tab: false
     children: []
@@ -57,7 +57,7 @@ items:
     file: content/fr/posts/_index.html
   - title: Publications
     slug: publications
-    target: "/resultats/publications/"
+    target: "/fr/resultats/publications/"
     kind: page
     new_tab: false
     children: []
@@ -66,7 +66,7 @@ items:
     file: content/fr/publications/_index.html
   - title: Outils
     slug: outils
-    target: "/resultats/outils/"
+    target: "/fr/resultats/outils/"
     kind: page
     new_tab: false
     children: []
@@ -75,7 +75,7 @@ items:
     file: content/fr/pages/resultats/outils/_index.html
   - title: Bases de données
     slug: bases-de-donnees
-    target: "/resultats/bases-de-donnees/"
+    target: "/fr/resultats/bases-de-donnees/"
     kind: page
     new_tab: false
     children: []
@@ -83,21 +83,21 @@ items:
     path: "/pages/resultats/bases-de-donnees"
     file: content/fr/pages/resultats/bases-de-donnees/_index.html
   descendants_targets:
-  - "/resultats/actualites/"
-  - "/resultats/bases-de-donnees/"
-  - "/resultats/outils/"
-  - "/resultats/publications/"
+  - "/fr/resultats/actualites/"
+  - "/fr/resultats/bases-de-donnees/"
+  - "/fr/resultats/outils/"
+  - "/fr/resultats/publications/"
   path: "/pages/resultats"
   file: content/fr/pages/resultats/_index.html
 - title: Écosystème
   slug: ecosysteme
-  target: "/ecosysteme/"
+  target: "/fr/ecosysteme/"
   kind: page
   new_tab: false
   children:
   - title: Gouvernance
     slug: gouvernance
-    target: "/ecosysteme/gouvernance-du-projet/"
+    target: "/fr/ecosysteme/gouvernance-du-projet/"
     kind: page
     new_tab: false
     children: []
@@ -106,7 +106,7 @@ items:
     file: content/fr/pages/ecosysteme/gouvernance-du-projet/_index.html
   - title: Consortium
     slug: consortium
-    target: "/ecosysteme/consortium/"
+    target: "/fr/ecosysteme/consortium/"
     kind: page
     new_tab: false
     children: []
@@ -114,13 +114,13 @@ items:
     path: "/pages/ecosysteme/consortium"
     file: content/fr/pages/ecosysteme/consortium/_index.html
   descendants_targets:
-  - "/ecosysteme/consortium/"
-  - "/ecosysteme/gouvernance-du-projet/"
+  - "/fr/ecosysteme/consortium/"
+  - "/fr/ecosysteme/gouvernance-du-projet/"
   path: "/pages/ecosysteme"
   file: content/fr/pages/ecosysteme/_index.html
 - title: Contact
   slug: contact
-  target: "/contactez-nous/"
+  target: "/fr/contactez-nous/"
   kind: page
   new_tab: false
   children: []
