@@ -125,6 +125,7 @@ items:
   new_tab: false
   children: []
   descendants_targets: []
+  html_class: menu-class-btn
   path: "/pages/contactez-nous"
   file: content/fr/pages/contactez-nous/_index.html
 - title: LinkedIn
@@ -134,4 +135,5 @@ items:
   new_tab: true
   children: []
   descendants_targets: []
+  html_class: menu-class-btn-light
 
