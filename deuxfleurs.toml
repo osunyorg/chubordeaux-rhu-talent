@@ -1127,6 +1127,10 @@ from = "/resultats/publications/2024-distinct-substrates-of-idiopathic-ventricul
 to = "/fr/resultats/publications/2024-distinct-substrates-of-idiopathic-ventricular-fibrillation-revealed-by-arrhythmia-characteristics-on/"
 
 [[redirects]]
+from = "/en/resultats/posts/resultat/index.html"
+to = "/en/resultats/posts/type/resultat/"
+
+[[redirects]]
 from = "/resultats/publications/2023-simultaneous-data-assimilation-and-cardiac-electrophysiology-model-correction-using-differentiable-p/index.html"
 to = "/fr/resultats/publications/2023-simultaneous-data-assimilation-and-cardiac-electrophysiology-model-correction-using-differentiable-p/"
 
