@@ -1,2 +1,5 @@
 commons:
   credit: Un site éco-conçu par <a href="https://yuna.work/" title="Yuna Orsini - lien externe" target="_blank" rel="noreferrer">Yuna Orsini</a>, <a href="https://www.noesya.coop/" title="Anthony Ferretti - lien externe" target="_blank" rel="noreferrer">Anthony Ferretti</a> et <a href="https://www.noesya.coop/" title="noesya - lien externe" target="_blank" rel="noreferrer">noesya</a> avec <a href="https://www.osuny.org/" title="Osuny - lien externe" target="_blank" rel="noreferrer">Osuny</a>
+  footer:
+    project: "Ce travail a bénéficié d'une aide de l’État gérée par l'<a href='https://anr.fr/' target='_blank' rel='noopener noreferrer'>Agence Nationale de la Recherche</a> au titre de France 2030 portant la référence ANR-23-RHUS-0015.
+              <br><br>DOI du projet : <a href='https://doi.org/10.67599/ANR-23-RHUS-0015' target='_blank' rel='noopener noreferrer'>https://doi.org/10.67599/ANR-23-RHUS-0015</a>"
