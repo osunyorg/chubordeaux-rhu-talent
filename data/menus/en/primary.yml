@@ -94,8 +94,46 @@ items:
   target: "/en/ecosysteme/"
   kind: page
   new_tab: false
-  children: []
-  descendants_targets: []
+  children:
+  - title: Governance
+    slug: governance
+    target: "/en/ecosysteme/gouvernance-du-projet/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/ecosysteme/gouvernance-du-projet"
+    file: content/en/pages/ecosysteme/gouvernance-du-projet/_index.html
+  - title: Consortium
+    slug: consortium
+    target: "/en/ecosysteme/consortium/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/ecosysteme/consortium"
+    file: content/en/pages/ecosysteme/consortium/_index.html
+  descendants_targets:
+  - "/en/ecosysteme/consortium/"
+  - "/en/ecosysteme/gouvernance-du-projet/"
   path: "/pages/ecosysteme"
   file: content/en/pages/ecosysteme/_index.html
+- title: Contact
+  slug: contact
+  target: "/en/contactez-nous/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  html_class: menu-class-btn
+  path: "/pages/contactez-nous"
+  file: content/en/pages/contactez-nous/_index.html
+- title: LinkedIn
+  slug: linkedin
+  target: https://www.linkedin.com/company/rhu-talent/
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
+  html_class: menu-class-btn-light
 
