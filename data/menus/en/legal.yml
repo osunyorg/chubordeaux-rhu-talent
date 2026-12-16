@@ -1,0 +1,31 @@
+---
+title: Informations légales
+items:
+- title: Legal Notice
+  slug: legal-notice
+  target: "/en/legal-terms/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/legal-terms"
+  file: content/en/pages/legal-terms/_index.html
+- title: Sitemap
+  slug: sitemap
+  target: "/en/sitemap/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/sitemap"
+  file: content/en/pages/sitemap/_index.html
+- title: Contact
+  slug: contact
+  target: "/en/contactez-nous/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/contactez-nous"
+  file: content/en/pages/contactez-nous/_index.html
+

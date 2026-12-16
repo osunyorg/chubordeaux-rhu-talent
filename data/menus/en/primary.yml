@@ -1,0 +1,101 @@
+---
+title: Menu principal
+items:
+- title: Project
+  slug: project
+  target: "/en/projet/"
+  kind: page
+  new_tab: false
+  children:
+  - title: Background
+    slug: background
+    target: "/en/projet/contexte-du-projet/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/projet/contexte-du-projet"
+    file: content/en/pages/projet/contexte-du-projet/_index.html
+  - title: Work Packages
+    slug: work-packages
+    target: "/en/projet/work-packages/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/projet/work-packages"
+    file: content/en/pages/projet/work-packages/_index.html
+  - title: Studies
+    slug: studies
+    target: "/en/projet/etudes-de-validation/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/projet/etudes-de-validation"
+    file: content/en/pages/projet/etudes-de-validation/_index.html
+  descendants_targets:
+  - "/en/projet/contexte-du-projet/"
+  - "/en/projet/etudes-de-validation/"
+  - "/en/projet/work-packages/"
+  path: "/pages/projet"
+  file: content/en/pages/projet/_index.html
+- title: Results
+  slug: results
+  target: "/en/resultats/"
+  kind: page
+  new_tab: false
+  children:
+  - title: News
+    slug: news
+    target: "/en/resultats/posts/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts"
+    file: content/en/posts/_index.html
+  - title: Publications
+    slug: publications
+    target: "/en/resultats/publications/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/publications"
+    file: content/en/publications/_index.html
+  - title: Tools
+    slug: tools
+    target: "/en/resultats/outils/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/resultats/outils"
+    file: content/en/pages/resultats/outils/_index.html
+  - title: Databases
+    slug: databases
+    target: "/en/resultats/bases-de-donnees/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/resultats/bases-de-donnees"
+    file: content/en/pages/resultats/bases-de-donnees/_index.html
+  descendants_targets:
+  - "/en/resultats/bases-de-donnees/"
+  - "/en/resultats/outils/"
+  - "/en/resultats/posts/"
+  - "/en/resultats/publications/"
+  path: "/pages/resultats"
+  file: content/en/pages/resultats/_index.html
+- title: Ecosystem
+  slug: ecosystem
+  target: "/en/ecosysteme/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/ecosysteme"
+  file: content/en/pages/ecosysteme/_index.html
+
